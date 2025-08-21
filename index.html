@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Baggy Jeans — Tienda de Ropa</title>
+    <meta name="description" content="Baggy Jeans: tienda de moda urbana y denim. Descubre jeans oversize, básicos y colecciones para todos." />
+    <meta name="theme-color" content="#111827" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle sr-only">
+      <div class="container nav">
+        <a class="brand" href="#" aria-label="Inicio Baggy Jeans">
+          <div class="logo" aria-hidden="true">BJ</div>
+          <span>Baggy Jeans</span>
+        </a>
+        <nav class="links" aria-label="Principal">
+          <a href="#colecciones">Colecciones</a>
+          <a href="#productos">Productos</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn-primary" href="#productos">Comprar ahora</a>
+        </div>
+        <label class="menu-btn" aria-label="Abrir menú" for="nav-toggle">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </label>
+      </div>
+      <div id="drawer" class="drawer">
+        <label class="drawer-overlay" for="nav-toggle" aria-label="Cerrar menú"></label>
+        <div class="drawer-panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <strong>Menú</strong>
+            <label class="menu-btn" aria-label="Cerrar menú" for="nav-toggle">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </label>
+          </div>
+          <a href="#colecciones">Colecciones</a>
+          <a href="#productos">Productos</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#contacto">Contacto</a>
+          <a class="btn btn-primary" href="#productos" style="margin-top:10px;">Comprar ahora</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div>
+            <div class="kicker">Nueva temporada 2025</div>
+            <h1>Baggy Jeans — Estilo que se mueve contigo</h1>
+            <p>Denim oversize, básicos premium y tendencias urbanas diseñadas para tu día a día. Calidad, comodidad y actitud en cada prenda.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#productos">Explorar colección</a>
+              <a class="btn btn-ghost" href="#colecciones">Ver categorías</a>
+            </div>
+          </div>
+          <div class="visual">
+            <img src="jeans/edicion_limitada.jpeg" alt="Edición Limitada" style="width:100%;border-radius:16px;object-fit:cover;">
+            <div class="visual-badge">Edición Limitada</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="colecciones" class="section">
+        <div class="container">
+          <h2>Colecciones</h2>
+          <p class="lead">Explora lo último en cortes baggy, oversized y accesorios que complementan tu look.</p>
+          <div class="grid cols-4">
+            <article class="card">
+              <div class="thumb" role="jeans/jean_nuevo.jpg" aria-label="Colección Hombre">
+                <img src="jeans/jean_nuevo.jpeg" alt="Colección Hombre" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+              </div>
+              <div class="body">
+                <div class="pill">Hombre</div>
+                <strong>Denim Essentials</strong>
+                <span class="muted">Cortes relajados y cómodos</span>
+              </div>
+            </article>
+            <article class="card">
+              <div class="thumb" role="jeans/jean_negro.jpg" aria-label="Colección Mujer">
+                <img src="jeans/ropa_mujer.jpeg" alt="Colección Mujer" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+              </div>
+              <div class="body">
+                <div class="pill">Mujer</div>
+                <strong>Oversize Fits</strong>
+                <span class="muted">Silhuetas modernas y versátiles</span>
+              </div>
+            </article>
+            <article class="card">
+              <div class="thumb" role="jeans/estilo_urbano.jpg" aria-label="Colección Unisex">
+                <img src="jeans/jean_negro.jpeg" alt="Colección Unisex" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+              </div>
+              <div class="body">
+                <div class="pill">Unisex</div>
+                <strong>Street Capsule</strong>
+                <span class="muted">Estilo urbano para todos</span>
+              </div>
+            </article>
+            <article class="card">
+              <div class="thumb" role="jeans/gorras.jpg" aria-label="Accesorios">
+                <img src="jeans/gorra.jpeg" alt="Accesorios" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+              </div>
+              <div class="body">
+                <div class="pill">Accesorios</div>
+                <strong>Detalles que elevan</strong>
+                <span class="muted">Gorras, cinturones y más</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="productos" class="section">
+        <div class="container">
+          <h2>Productos destacados</h2>
+          <p class="lead">Una selección curada de nuestros favoritos para empezar.</p>
+          <div class="grid cols-3">
+            <article class="card">
+              <div class="thumb" role="img" aria-label="Jean Baggy Azul">
+                <img src="jeans/jean_nuevo.jpeg" alt="Jean Baggy Azul" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+              </div>
+              <div class="body">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                  <strong>Jean Baggy Azul</strong>
+                  <span class="pill">Nuevo</span>
+                </div>
+                <div class="price">S/ 129.90</div>
+                <button class="btn btn-ghost" type="button">Ver detalle</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="thumb" role="img" aria-label="Jean Oversize Negro">
+                <img src="jeans/jean_negro.jpeg" alt="Jean Oversize Negro" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+              </div>
+              <div class="body">
+                <strong>Jean Oversize Negro</strong>
+                <div class="price">S/ 139.90</div>
+                <button class="btn btn-ghost" type="button">Ver detalle</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="thumb" role="img" aria-label="Cargo Wide Fit">
+                <img src="jeans/cargo_white.jpeg" alt="Cargo Wide Fit" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+              </div>
+              <div class="body">
+                <strong>Cargo Wide Fit</strong>
+                <div class="price">S/ 149.90</div>
+                <button class="btn btn-ghost" type="button">Ver detalle</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="thumb" role="img" aria-label="Hoodie Oversize">
+                <img src="jeans/canguro.jpeg" alt="Hoodie Oversize" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+              </div>
+              <div class="body">
+                <strong>Hoodie Oversize</strong>
+                <div class="price">S/ 119.90</div>
+                <button class="btn btn-ghost" type="button">Ver detalle</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="thumb" role="img" aria-label="Cinturón Denim">
+                <img src="jeans/cinturon.jpeg" alt="Cinturón Denim" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+              </div>
+              <div class="body">
+                <strong>Cinturón Denim</strong>
+                <div class="price">S/ 59.90</div>
+                <button class="btn btn-ghost" type="button">Ver detalle</button>
+              </div>
+            </article>
+            <article class="card">
+              <div class="thumb" role="img" aria-label="Gorra Vintage">
+                <img src="jeans/gorras.jpeg" alt="Gorra Vintage" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">
+              </div>
+              <div class="body">
+                <strong>Gorra Vintage</strong>
+                <div class="price">S/ 49.90</div>
+                <button class="btn btn-ghost" type="button">Ver detalle</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="nosotros" class="section">
+        <div class="container">
+          <div class="about">
+            <h2>Nosotros</h2>
+            <p class="lead">En Baggy Jeans creemos en prendas que acompañan tu ritmo. Diseñamos con materiales de calidad y fits cómodos para que te muevas sin límites.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="section">
+        <div class="container">
+          <div class="contact">
+            <h2>Contacto</h2>
+            <p class="lead">¿Quieres recibir novedades y ofertas? Déjanos tu correo.</p>
+            <form onsubmit="event.preventDefault(); alert('¡Gracias! Te contactaremos pronto.');">
+              <label class="sr-only" for="email">Correo electrónico</label>
+              <input id="email" name="email" type="email" placeholder="tu@email.com" required />
+              <button class="btn btn-primary" type="submit">Suscribirme</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container foot">
+        <div>
+          © 2025 Baggy Jeans · Hecho con estilo urbano
+        </div>
+        <div class="social" aria-label="Redes sociales">
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M14 9h3V6h-3a3 3 0 0 0-3 3v3H8v3h3v6h3v-6h3l1-3h-4V9a1 1 0 0 1 1-1Z" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M14.5 3v9.5a3.5 3.5 0 1 1-2.6-3.38V6.2a6.5 6.5 0 1 0 8.6 6.13V9.9A6.5 6.5 0 0 1 14.5 3Z" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+
+  </body>
+</html>
+
+
